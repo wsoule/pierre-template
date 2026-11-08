@@ -39,6 +39,7 @@
     "build",
     ".vite",
     "pnpm-lock.yaml",
+    "LICENSE.md",
     ".next",
     ".source",
     ".vercel",
